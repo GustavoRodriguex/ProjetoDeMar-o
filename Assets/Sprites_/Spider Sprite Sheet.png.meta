@@ -1,0 +1,303 @@
+fileFormatVersion: 2
+guid: 938d48e65e359b348ada558a4949717b
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spider Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 480
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f034b1de697bf44b02955a2f99e760
+      internalID: -1224483388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 480
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a0d1544854f6694db44d95d242f3281
+      internalID: 1815986543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 480
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5e36d3995345404da05bfddf6b100ad
+      internalID: 1197275465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 480
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26ab49a541ac6bf48a6603ce7a9ee196
+      internalID: 1138435329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 480
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec29bfdde94bd584e9affe1ce7f24e2e
+      internalID: -8292320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Spider Sprite Sheet_0: -1224483388
+      Spider Sprite Sheet_1: 1815986543
+      Spider Sprite Sheet_10: 838870353
+      Spider Sprite Sheet_11: 280798477
+      Spider Sprite Sheet_12: -1522694666
+      Spider Sprite Sheet_13: 1149429880
+      Spider Sprite Sheet_14: -107983249
+      Spider Sprite Sheet_15: -2042898234
+      Spider Sprite Sheet_16: 242106371
+      Spider Sprite Sheet_17: 551955133
+      Spider Sprite Sheet_18: 1684332110
+      Spider Sprite Sheet_19: 1631310133
+      Spider Sprite Sheet_2: 1197275465
+      Spider Sprite Sheet_20: -1149555221
+      Spider Sprite Sheet_21: -1056577254
+      Spider Sprite Sheet_22: 442287735
+      Spider Sprite Sheet_23: 1217870957
+      Spider Sprite Sheet_24: 1554831956
+      Spider Sprite Sheet_25: -1957752759
+      Spider Sprite Sheet_26: -274611984
+      Spider Sprite Sheet_27: 210571467
+      Spider Sprite Sheet_28: -1707917977
+      Spider Sprite Sheet_29: -1722160002
+      Spider Sprite Sheet_3: 1138435329
+      Spider Sprite Sheet_30: -1133422686
+      Spider Sprite Sheet_31: 1859779693
+      Spider Sprite Sheet_32: -1967215428
+      Spider Sprite Sheet_33: 1867226963
+      Spider Sprite Sheet_34: -1438328121
+      Spider Sprite Sheet_35: 524326978
+      Spider Sprite Sheet_36: 692719908
+      Spider Sprite Sheet_37: -1933591454
+      Spider Sprite Sheet_38: 61258149
+      Spider Sprite Sheet_39: -426692317
+      Spider Sprite Sheet_4: -8292320
+      Spider Sprite Sheet_40: -1223499371
+      Spider Sprite Sheet_41: 87189210
+      Spider Sprite Sheet_42: -1845926731
+      Spider Sprite Sheet_43: -595536064
+      Spider Sprite Sheet_44: 1397778254
+      Spider Sprite Sheet_45: 1021940730
+      Spider Sprite Sheet_46: 1101695913
+      Spider Sprite Sheet_47: -623555319
+      Spider Sprite Sheet_48: 416042494
+      Spider Sprite Sheet_49: 114223716
+      Spider Sprite Sheet_5: -668003099
+      Spider Sprite Sheet_50: 142273870
+      Spider Sprite Sheet_51: -1596340039
+      Spider Sprite Sheet_52: -1696073810
+      Spider Sprite Sheet_53: -1184368169
+      Spider Sprite Sheet_54: -683646773
+      Spider Sprite Sheet_55: 888935616
+      Spider Sprite Sheet_56: 1826185265
+      Spider Sprite Sheet_57: -1973693457
+      Spider Sprite Sheet_58: 1887421519
+      Spider Sprite Sheet_59: 1473521954
+      Spider Sprite Sheet_6: 141126070
+      Spider Sprite Sheet_60: -526678571
+      Spider Sprite Sheet_61: -462765044
+      Spider Sprite Sheet_62: -204768908
+      Spider Sprite Sheet_63: -565373282
+      Spider Sprite Sheet_64: -891807554
+      Spider Sprite Sheet_65: -1018648175
+      Spider Sprite Sheet_66: -1608295553
+      Spider Sprite Sheet_67: 1017995955
+      Spider Sprite Sheet_68: -1755413555
+      Spider Sprite Sheet_69: -1618948450
+      Spider Sprite Sheet_7: -398191574
+      Spider Sprite Sheet_70: -893817903
+      Spider Sprite Sheet_71: -833759077
+      Spider Sprite Sheet_72: 1067419013
+      Spider Sprite Sheet_73: 1542684209
+      Spider Sprite Sheet_74: 1062828319
+      Spider Sprite Sheet_75: -351760573
+      Spider Sprite Sheet_76: -646471385
+      Spider Sprite Sheet_77: 899442160
+      Spider Sprite Sheet_78: 80726952
+      Spider Sprite Sheet_79: 128171333
+      Spider Sprite Sheet_8: 1031035671
+      Spider Sprite Sheet_80: -57624968
+      Spider Sprite Sheet_81: 1574078942
+      Spider Sprite Sheet_82: -1698672468
+      Spider Sprite Sheet_83: 1625203411
+      Spider Sprite Sheet_9: 1269664771
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
