@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 1378189434592480821}
   m_Layer: 0
   m_Name: Inimigo
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -193,6 +193,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3d6e1d69fbc1e3741b6a036f8578de42, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 5
+  moveSpeed: 4
   maxHits: 2
+  health: 10
+  xpPrefab: {fileID: 1445678749855135030, guid: e18026881a5caf5428d396e2f5a11c85, type: 3}
   cooldownHit: 0.5

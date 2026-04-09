@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 9117238208067448143}
   - component: {fileID: 1101527662435380401}
   - component: {fileID: 7785580201045014506}
+  - component: {fileID: 5653386221740308700}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -194,3 +195,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSpeed: 5
+--- !u!114 &5653386221740308700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1164122195693861930}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 274bdcf00f25431468d13ffae095d8b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bulletPrefab: {fileID: 8680719594984739982, guid: 4a4c0cf20512bfa4bb47fd50590c9def, type: 3}
+  fireRate: 0.8
+  spreadAngle: 15

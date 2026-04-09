@@ -1,7 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using System.Collections;
 
 public class Enemy : MonoBehaviour
 {
@@ -10,6 +9,11 @@ public class Enemy : MonoBehaviour
 
     public int maxHits = 2;
     private int currentHits = 0;
+
+    public float health = 10f;
+
+    [Header("XP Drop")]
+    public GameObject xpPrefab; // ?? prefab do XP
 
     private Transform playerTransform;
     private Rigidbody2D rb;
@@ -55,7 +59,6 @@ public class Enemy : MonoBehaviour
 
             Debug.Log("Hits no inimigo: " + currentHits);
 
-            // ?? efeito visual de dano
             StartCoroutine(EfeitoDano());
 
             if (currentHits >= maxHits)
@@ -70,7 +73,7 @@ public class Enemy : MonoBehaviour
     IEnumerator EfeitoDano()
     {
         spriteRenderer.color = Color.red;
-        yield return new WaitForSeconds(0.15f); // tempo vermelho
+        yield return new WaitForSeconds(0.15f);
         spriteRenderer.color = Color.white;
     }
 
@@ -81,8 +84,25 @@ public class Enemy : MonoBehaviour
         podeTomarHit = true;
     }
 
+    public void TakeDamage(float damage)
+    {
+        health -= damage;
+        StartCoroutine(EfeitoDano());
+
+        if (health <= 0)
+        {
+            Morrer();
+        }
+    }
+
     void Morrer()
     {
+        // ?? Spawn do XP
+        if (xpPrefab != null)
+        {
+            Instantiate(xpPrefab, transform.position, Quaternion.identity);
+        }
+
         Destroy(gameObject);
     }
 }
